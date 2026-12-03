@@ -33,7 +33,7 @@ Two people, one laptop, each on their own Bluetooth headphones.</p>
 - **Presets** such as "Movie night".
 - **Recovers by itself** when a Bluetooth headphone drops and comes back.
 - **Puts your Windows sound settings back** when you stop or quit.
-- **Updates itself** from this page (installed version).
+- **Updates itself** from this page (installed version). Some updates are required: the app will ask you to install them before it can start playing.
 - **No driver needed.** A virtual audio cable is supported as an optional extra.
 
 ## Install
