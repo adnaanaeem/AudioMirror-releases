@@ -1,2 +1,61 @@
-# AudioMirror-releases
-AudioMirror installers and update feed (source is private)
+<p align="center">
+  <img src="media/icon.png" width="128" alt="AudioMirror icon">
+</p>
+
+<h1 align="center">AudioMirror</h1>
+
+<p align="center">Play your Windows PC's sound on several headphones at once.<br>
+Two people, one laptop, each on their own Bluetooth headphones.</p>
+
+<p align="center">
+  <a href="https://github.com/adnaanaeem/AudioMirror-releases/releases/latest/download/AudioMirrorApp-win-Setup.exe"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/adnaanaeem/AudioMirror-releases/releases/latest/download/AudioMirrorApp-win-Portable.zip">Portable zip</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/adnaanaeem/AudioMirror-releases/releases">All versions</a>
+</p>
+
+## Screenshots
+
+| Main screen | Sound controls |
+|---|---|
+| <img src="media/dashboard.png" width="360" alt="Main screen: Start button, headphone list and sync slider"> | <img src="media/sound.png" width="360" alt="Sound tab: master volume and a card for each device"> |
+
+| Presets | App settings | About |
+|---|---|---|
+| <img src="media/presets.png" width="260" alt="Presets tab"> | <img src="media/app.png" width="260" alt="App tab: startup options and connection health"> | <img src="media/about.png" width="260" alt="About screen with developer details"> |
+
+## What it does
+
+- **One button.** Tick your headphones and press Start.
+- **One sync slider.** Slide toward the headphone that plays early until they match.
+- **Per-device control.** Volume, mute and delay for each output.
+- **Presets** such as "Movie night".
+- **Recovers by itself** when a Bluetooth headphone drops and comes back.
+- **Puts your Windows sound settings back** when you stop or quit.
+- **Updates itself** from this page (installed version).
+- **No driver needed.** A virtual audio cable is supported as an optional extra.
+
+## Install
+
+1. Download and run **AudioMirrorApp-win-Setup.exe**. It installs the .NET 8 Desktop Runtime if your PC does not have it.
+2. The installer is not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**.
+3. Pair your headphones in Windows, open AudioMirror, tick them and press **Start**.
+
+Built for Windows 10 (2004 or newer) and Windows 11, 64-bit. Tested on Windows 11.
+
+## Good to know
+
+- Bluetooth headphones each add their own delay, which Windows cannot measure reliably, so sync is adjusted by ear.
+- AudioMirror can only delay sound, never make it earlier. If sound lags the picture, use your video player's audio-offset setting.
+- Without a virtual audio cable, the headphone that is the Windows default plays the original sound directly and cannot be delayed; the others can.
+- Using two Bluetooth headphones at once depends on your PC's Bluetooth adapter.
+- This is an early version.
+
+## Developer
+
+**Adnan Naeem** · AOMATA TECH · Lahore, Pakistan
+[GitHub](https://github.com/adnaanaeem) · [LinkedIn](https://www.linkedin.com/in/adnaanaeem)
+
+This repository holds installers and updates only. The source code is private.
+Open-source libraries used are listed, with their licences, in `THIRD_PARTY_LICENSES.txt`.
