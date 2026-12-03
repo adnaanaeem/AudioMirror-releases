@@ -17,13 +17,17 @@ Two people, one laptop, each on their own Bluetooth headphones.</p>
 
 ## Screenshots
 
-| Main screen | Sound controls |
-|---|---|
-| <img src="media/dashboard.png" width="360" alt="Main screen: Start button, headphone list and sync slider"> | <img src="media/sound.png" width="360" alt="Sound tab: master volume and a card for each device"> |
+_Some screenshots show the next version. **Join party** (listening on phones over Wi-Fi) and the theme choice are not in the current download yet._
 
-| Presets | App settings | About |
+<img src="media/party.png" width="700" alt="Main screen with the Join party panel: QR code, address and one phone joined">
+
+| Main screen | Sync two headphones | Sound controls |
 |---|---|---|
-| <img src="media/presets.png" width="260" alt="Presets tab"> | <img src="media/app.png" width="260" alt="App tab: startup options and connection health"> | <img src="media/about.png" width="260" alt="About screen with developer details"> |
+| <img src="media/dashboard.png" width="260" alt="Main screen: Start button, headphone list and Join party"> | <img src="media/sync.png" width="260" alt="Two headphones ticked with the sync slider"> | <img src="media/sound.png" width="260" alt="Sound tab: master volume and a card for each device"> |
+
+| Presets | App settings and theme | About |
+|---|---|---|
+| <img src="media/presets.png" width="260" alt="Presets tab"> | <img src="media/app.png" width="260" alt="App tab: Dark, Light or System theme, startup options and connection health"> | <img src="media/about.png" width="260" alt="About screen with developer details"> |
 
 ## What it does
 
