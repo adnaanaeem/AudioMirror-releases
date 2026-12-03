@@ -44,6 +44,14 @@ Two people, one laptop, each on their own Bluetooth headphones.</p>
 
 Built for Windows 10 (2004 or newer) and Windows 11, 64-bit. Tested on Windows 11.
 
+## Trial and licence
+
+- **Free for 14 days**, with every feature.
+- After that you need a licence key. A key works on **one PC**.
+- To get one, open AudioMirror, click **Enter key**, copy your **device code** and send it to the developer on [LinkedIn](https://www.linkedin.com/in/adnaanaeem). Paste the key you receive and press **Activate**.
+- Keys are checked on your PC; no account or internet connection is needed to use them.
+- After a Windows reinstall or on a new PC you need a new key.
+
 ## Good to know
 
 - Bluetooth headphones each add their own delay, which Windows cannot measure reliably, so sync is adjusted by ear.
