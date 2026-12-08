@@ -64,6 +64,10 @@ Built for Windows 10 (2004 or newer) and Windows 11, 64-bit. Tested on Windows 1
 - Using two Bluetooth headphones at once depends on your PC's Bluetooth adapter.
 - This is an early version.
 
+## Privacy
+
+AudioMirror collects no personal data. Read the [privacy policy](PRIVACY.md).
+
 ## Developer
 
 **Adnan Naeem** · AOMATA TECH · Lahore, Pakistan
