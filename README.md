@@ -52,17 +52,13 @@ _Some screenshots show the next version. **Join party** (listening on phones ove
 
 Built for Windows 10 (2004 or newer) and Windows 11, 64-bit. Tested on Windows 11.
 
-## Trial and licence
+## Price
 
-**Microsoft Store:** US$12.49 once (the price differs by country). The Store handles payment and updates.
+**Buy AudioMirror on the [Microsoft Store](https://apps.microsoft.com/detail/9NRW4MCMD5K9):** US$12.49 once (the price differs by country). Microsoft handles the payment, updates and refunds. No licence key is needed.
 
-**Direct download:**
+The direct download on this page is **free to try for 14 days**, with every feature. After that, get AudioMirror from the Microsoft Store.
 
-- **Free for 14 days**, with every feature.
-- After that you need a licence key. A key works on **one PC**.
-- To get one, open AudioMirror, click **Enter key**, copy your **device code** and send it to the developer on [LinkedIn](https://www.linkedin.com/in/adnaanaeem). Paste the key you receive and press **Activate**.
-- Keys are checked on your PC; no account or internet connection is needed to use them.
-- After a Windows reinstall or on a new PC you need a new key.
+Already have a licence key? It still works: open AudioMirror, click the licence line, then **I already have a licence key**. (In version 0.1.5 the button says **Enter key**.)
 
 ## Good to know
 
