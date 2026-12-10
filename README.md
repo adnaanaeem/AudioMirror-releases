@@ -8,6 +8,11 @@
 Two people, one laptop, each on their own Bluetooth headphones.</p>
 
 <p align="center">
+  <a href="https://apps.microsoft.com/detail/9NRW4MCMD5K9"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="220" alt="Get AudioMirror from the Microsoft Store"></a><br>
+  <sub>Just published. If the Store says "Product not found", try again in a few hours.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/adnaanaeem/AudioMirror-releases/releases/latest/download/AudioMirrorApp-win-Setup.exe"><b>Download for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/adnaanaeem/AudioMirror-releases/releases/latest/download/AudioMirrorApp-win-Portable.zip">Portable zip</a>
@@ -17,7 +22,7 @@ Two people, one laptop, each on their own Bluetooth headphones.</p>
 
 ## Screenshots
 
-_Some screenshots show the next version. **Join party** (listening on phones over Wi-Fi) and the theme choice are not in the current download yet._
+_Some screenshots show the next version. **Join party** (listening on phones over Wi-Fi) and the theme choice are in the Microsoft Store version, not in the direct download yet._
 
 <img src="media/party.png" width="700" alt="Main screen with the Join party panel: QR code, address and one phone joined">
 
@@ -49,6 +54,10 @@ _Some screenshots show the next version. **Join party** (listening on phones ove
 Built for Windows 10 (2004 or newer) and Windows 11, 64-bit. Tested on Windows 11.
 
 ## Trial and licence
+
+**Microsoft Store:** free for 15 days, then US$12 once (the price may differ by country). The Store handles payment and updates.
+
+**Direct download:**
 
 - **Free for 14 days**, with every feature.
 - After that you need a licence key. A key works on **one PC**.
