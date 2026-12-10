@@ -54,7 +54,7 @@ Built for Windows 10 (2004 or newer) and Windows 11, 64-bit. Tested on Windows 1
 
 ## Trial and licence
 
-**Microsoft Store:** free for 15 days, then US$12 once (the price may differ by country). The Store handles payment and updates.
+**Microsoft Store:** US$12.49 once (the price differs by country). The Store handles payment and updates.
 
 **Direct download:**
 
