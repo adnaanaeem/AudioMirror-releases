@@ -8,8 +8,7 @@
 Two people, one laptop, each on their own Bluetooth headphones.</p>
 
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9NRW4MCMD5K9"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="220" alt="Get AudioMirror from the Microsoft Store"></a><br>
-  <sub>Just published. If the Store says "Product not found", try again in a few hours.</sub>
+  <a href="https://apps.microsoft.com/detail/9NRW4MCMD5K9"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="220" alt="Get AudioMirror from the Microsoft Store"></a>
 </p>
 
 <p align="center">
