@@ -54,7 +54,7 @@ Built for Windows 10 (2004 or newer) and Windows 11, 64-bit. Tested on Windows 1
 
 ## Price
 
-**Buy AudioMirror on the [Microsoft Store](https://apps.microsoft.com/detail/9NRW4MCMD5K9):** US$12.49 once (the price differs by country). Microsoft handles the payment, updates and refunds. No licence key is needed.
+**Get AudioMirror on the [Microsoft Store](https://apps.microsoft.com/detail/9NRW4MCMD5K9):** free for 15 days, then US$12.49 once (the price differs by country). Microsoft handles the payment, updates and refunds. No licence key is needed.
 
 The direct download on this page is **free to try for 14 days**, with every feature. After that, get AudioMirror from the Microsoft Store.
 
